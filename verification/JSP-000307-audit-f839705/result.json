@@ -1,0 +1,183 @@
+{
+  "scope": "target_checks_only",
+  "semantic_verdict": "not_determined",
+  "preflight": {
+    "ready_for_target_checks": true,
+    "issues": [],
+    "head": "f8397059b36eab96e7af81d9449f9938f1ca0669",
+    "git_status": "",
+    "toolchain_file": "leanprover/lean4:v4.33.1",
+    "file_sha256": {
+      "JSP000307.lean": "8a16f76e687f51e0cfbf002c9e67aebc7a0d22f4cbdda2adb4a56e241b81f480",
+      "lake-manifest.json": "7e5883a6100e574da4586e00762f3e72da4040e1cf2437ab09ec2061281dee2e",
+      "lakefile.lean": null,
+      "lakefile.toml": "fc0cd9e1d095a1f978f136cdb899cbc47b0193505bbb43a0d9e9a8d2ab0d1546",
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+    },
+    "manual_preconditions": [
+      "isolation and resource limits established",
+      "clean source build and trusted cache provenance recorded",
+      "actual dependency SHAs match fixed evidence",
+      "tool binaries are trusted and match the pinned toolchain",
+      "all untracked inputs and module/source mappings reviewed"
+    ],
+    "checker_compatibility": "not_probed; inspect pinned checker separately"
+  },
+  "commands": [
+    {
+      "argv": [
+        "/Users/doge/.elan/bin/lake",
+        "--version"
+      ],
+      "cwd": "/Users/doge/.zcode/workspace/draft-c879c43a-d00c-4eea-bcd3-c298b605bf72/jsp-lean-proofs/proofs/JSP000307-infinitude/lean",
+      "log": "/private/tmp/jsp-000307-official-f839705/version-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.076,
+      "log_sha256": "e475ba02fef5717a6caa256e1e25ac50268497b7d1e36955357f37b4701ee4a0"
+    },
+    {
+      "argv": [
+        "/Users/doge/.elan/bin/lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "cwd": "/Users/doge/.zcode/workspace/draft-c879c43a-d00c-4eea-bcd3-c298b605bf72/jsp-lean-proofs/proofs/JSP000307-infinitude/lean",
+      "log": "/private/tmp/jsp-000307-official-f839705/version-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 0.828,
+      "log_sha256": "4762d596346ad354e28668de62b7eeae7de5d531b9a7b1c182ca59cfacd81bdd"
+    },
+    {
+      "argv": [
+        "/Users/doge/.elan/bin/lake",
+        "build",
+        "+JSP000307"
+      ],
+      "cwd": "/Users/doge/.zcode/workspace/draft-c879c43a-d00c-4eea-bcd3-c298b605bf72/jsp-lean-proofs/proofs/JSP000307-infinitude/lean",
+      "log": "/private/tmp/jsp-000307-official-f839705/0000-0.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 2.959,
+      "log_sha256": "b31da254f412ecea07fa6029e5af15be9a16394fb1a23fd8ae59ad7290fb7f49"
+    },
+    {
+      "argv": [
+        "/Users/doge/.elan/bin/lake",
+        "env",
+        "lean",
+        "/Users/doge/.zcode/workspace/draft-c879c43a-d00c-4eea-bcd3-c298b605bf72/jsp-lean-proofs/proofs/JSP000307-infinitude/lean/JSP000307.lean"
+      ],
+      "cwd": "/Users/doge/.zcode/workspace/draft-c879c43a-d00c-4eea-bcd3-c298b605bf72/jsp-lean-proofs/proofs/JSP000307-infinitude/lean",
+      "log": "/private/tmp/jsp-000307-official-f839705/0000-1.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 22.995,
+      "log_sha256": "608410a07fd65e4f4d37100863678457025c7a0309e986caabe276adf206d6e8"
+    },
+    {
+      "argv": [
+        "/Users/doge/.elan/bin/lake",
+        "env",
+        "lean",
+        "/private/tmp/jsp-000307-official-f839705/Audit0000.lean"
+      ],
+      "cwd": "/Users/doge/.zcode/workspace/draft-c879c43a-d00c-4eea-bcd3-c298b605bf72/jsp-lean-proofs/proofs/JSP000307-infinitude/lean",
+      "log": "/private/tmp/jsp-000307-official-f839705/0000-2.log",
+      "exit_code": 0,
+      "status": "ok",
+      "seconds": 7.855,
+      "log_sha256": "f328fc087a9b3499c14d7d3363ac681c4aa4fd0c3ecdd767310b056670f75ce0"
+    }
+  ],
+  "targets": [
+    {
+      "id": "jsp_000307_infinitude",
+      "declaration": "JSP000307.jsp_000307",
+      "audit_file": "/private/tmp/jsp-000307-official-f839705/Audit0000.lean",
+      "audit_sha256": "47c7bb14c5a5d87ea676d2fe37a9ded3725393da0341b2f9478abba910bf02d6",
+      "status": "standard_axioms_only",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "commands": [
+        {
+          "argv": [
+            "/Users/doge/.elan/bin/lake",
+            "build",
+            "+JSP000307"
+          ],
+          "cwd": "/Users/doge/.zcode/workspace/draft-c879c43a-d00c-4eea-bcd3-c298b605bf72/jsp-lean-proofs/proofs/JSP000307-infinitude/lean",
+          "log": "/private/tmp/jsp-000307-official-f839705/0000-0.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 2.959,
+          "log_sha256": "b31da254f412ecea07fa6029e5af15be9a16394fb1a23fd8ae59ad7290fb7f49"
+        },
+        {
+          "argv": [
+            "/Users/doge/.elan/bin/lake",
+            "env",
+            "lean",
+            "/Users/doge/.zcode/workspace/draft-c879c43a-d00c-4eea-bcd3-c298b605bf72/jsp-lean-proofs/proofs/JSP000307-infinitude/lean/JSP000307.lean"
+          ],
+          "cwd": "/Users/doge/.zcode/workspace/draft-c879c43a-d00c-4eea-bcd3-c298b605bf72/jsp-lean-proofs/proofs/JSP000307-infinitude/lean",
+          "log": "/private/tmp/jsp-000307-official-f839705/0000-1.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 22.995,
+          "log_sha256": "608410a07fd65e4f4d37100863678457025c7a0309e986caabe276adf206d6e8"
+        },
+        {
+          "argv": [
+            "/Users/doge/.elan/bin/lake",
+            "env",
+            "lean",
+            "/private/tmp/jsp-000307-official-f839705/Audit0000.lean"
+          ],
+          "cwd": "/Users/doge/.zcode/workspace/draft-c879c43a-d00c-4eea-bcd3-c298b605bf72/jsp-lean-proofs/proofs/JSP000307-infinitude/lean",
+          "log": "/private/tmp/jsp-000307-official-f839705/0000-2.log",
+          "exit_code": 0,
+          "status": "ok",
+          "seconds": 7.855,
+          "log_sha256": "f328fc087a9b3499c14d7d3363ac681c4aa4fd0c3ecdd767310b056670f75ce0"
+        }
+      ]
+    }
+  ],
+  "mechanical_status": "standard_axioms_only",
+  "tool_versions": [
+    "Lake version 5.0.0-src+819816b (Lean version 4.33.1)\n",
+    "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)\n"
+  ],
+  "after": {
+    "ready_for_target_checks": true,
+    "issues": [],
+    "head": "f8397059b36eab96e7af81d9449f9938f1ca0669",
+    "git_status": "",
+    "toolchain_file": "leanprover/lean4:v4.33.1",
+    "file_sha256": {
+      "JSP000307.lean": "8a16f76e687f51e0cfbf002c9e67aebc7a0d22f4cbdda2adb4a56e241b81f480",
+      "lake-manifest.json": "7e5883a6100e574da4586e00762f3e72da4040e1cf2437ab09ec2061281dee2e",
+      "lakefile.lean": null,
+      "lakefile.toml": "fc0cd9e1d095a1f978f136cdb899cbc47b0193505bbb43a0d9e9a8d2ab0d1546",
+      "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+    },
+    "manual_preconditions": [
+      "isolation and resource limits established",
+      "clean source build and trusted cache provenance recorded",
+      "actual dependency SHAs match fixed evidence",
+      "tool binaries are trusted and match the pinned toolchain",
+      "all untracked inputs and module/source mappings reviewed"
+    ],
+    "checker_compatibility": "not_probed; inspect pinned checker separately"
+  },
+  "inputs_stable": true,
+  "manifest_sha256": "bbac9818acb8ee5ccb6ac7bbb239f5d2df1455a602c469570883e0f787bfc7c4",
+  "script_sha256": "5db45dddcb4d588bc27e7c7161fbca5cedaa3e73e1c40843d21f5a214323cd07",
+  "exit_code": 0
+}

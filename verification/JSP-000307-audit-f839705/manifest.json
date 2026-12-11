@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "project": {
+    "root": "/Users/doge/.zcode/workspace/draft-c879c43a-d00c-4eea-bcd3-c298b605bf72/jsp-lean-proofs/proofs/JSP000307-infinitude/lean",
+    "repository": "https://github.com/doge-th/jsp-lean-proofs",
+    "commit": "f8397059b36eab96e7af81d9449f9938f1ca0669",
+    "toolchain": "leanprover/lean4:v4.33.1"
+  },
+  "problems": [
+    {
+      "id": "JSP-000307",
+      "source": "https://github.com/TheJustinSunPrize/awards/blob/main/problems/catalog-0301-0400.md#JSP-000307",
+      "requirements": [
+        {
+          "id": "infinitude",
+          "description": "There are infinitely many natural numbers n for which the largest prime factors of n, n+1, and n+2 are strictly decreasing in that order. A single witness or conditional prime family is insufficient.",
+          "targets": [
+            "jsp_000307_infinitude"
+          ],
+          "coverage": "full",
+          "evidence": "The target is Set.Infinite of the exact formal-conjectures predicate; clean pinned build, direct source check, standard-axiom audit, and leanchecker replay."
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "jsp_000307_infinitude",
+      "problem": "JSP-000307",
+      "role": "theorem",
+      "module": "JSP000307",
+      "source": "JSP000307.lean",
+      "declaration": "JSP000307.jsp_000307"
+    }
+  ]
+}

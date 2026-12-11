@@ -1,0 +1,60 @@
+ℹ [9000/9001] Built JSP000307 (18s)
+info: JSP000307.lean:21:0: 'JSP000307.jsp_000307' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9001 jobs).
+'Erdos372Project.not_isPeak_and_isPeak_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.triplet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.exists_not_isPeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.erdos_372_of_densityHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.erdos_372_of_densityHypothesis_official' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.mertens_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.mertens_lower_pred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.chi_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.abs_sum_Ioc_chi_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.abel_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.abs_Lchi_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.Lchi_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.abs_sum_chi_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.sum_chi_log_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.abs_sum_fChi_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.sum_vonMangoldt_div_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.sum_one_add_chi_vonMangoldt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.sum_primesLE_one_add_chi_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.not_four_dvd_sq_sub_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.mod_eight_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.modEq_or_dvd_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.card_rootsUpTo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.card_rootsUpTo_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.vonMangoldt_mul_card_rootsUpTo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.card_nonRoots_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.card_goodResidues_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.card_sieve_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.card_sieve_le_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.prod_one_sub_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.card_sieve_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.sm_le_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.sm_eq_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.log_le_sm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.sum_sm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.sum_sm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.sum_log_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.star_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.sum_vonMangoldt_div_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.sum_block_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.sum_block_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.block_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.exists_primeSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.densityHypothesis_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.erdos_372' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos372Project.erdos_372_official' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK: standard axioms only.
+OK: Erdos372.Blocks
+OK: Erdos372.Character
+OK: Erdos372.ChebyshevStep
+OK: Erdos372.Density
+OK: Erdos372.Mertens
+OK: Erdos372.MertensMod8
+OK: Erdos372.Reduction
+OK: Erdos372.Roots
+OK: Erdos372.Sieve
+OK: FormalConjecturesForMathlib.Data.Nat.MaxPrimeFac
+OK: every declaration replayed in the kernel.

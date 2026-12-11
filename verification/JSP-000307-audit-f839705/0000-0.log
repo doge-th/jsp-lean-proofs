@@ -1,0 +1,3 @@
+ℹ [8999/8999] Replayed JSP000307
+info: JSP000307.lean:21:0: 'JSP000307.jsp_000307' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8999 jobs).

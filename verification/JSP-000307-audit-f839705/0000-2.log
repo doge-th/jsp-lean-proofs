@@ -1,0 +1,33 @@
+/private/tmp/jsp-000307-official-f839705/Audit0000.lean:3:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+JSP000307.jsp_000307 : @Set.Infinite.{0} Nat
+  (@Set.ofPred.{0} Nat fun (n : Nat) =>
+    And
+      (@GT.gt.{0} Nat instLTNat (Nat.maxPrimeFac n)
+        (Nat.maxPrimeFac
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+      (@GT.gt.{0} Nat instLTNat
+        (Nat.maxPrimeFac
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+        (Nat.maxPrimeFac
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))
+theorem JSP000307.jsp_000307 : @Set.Infinite.{0} Nat
+  (@Set.ofPred.{0} Nat fun (n : Nat) =>
+    And
+      (@GT.gt.{0} Nat instLTNat (Nat.maxPrimeFac n)
+        (Nat.maxPrimeFac
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))
+      (@GT.gt.{0} Nat instLTNat
+        (Nat.maxPrimeFac
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+        (Nat.maxPrimeFac
+          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))) :=
+Erdos372Project.erdos_372
+'JSP000307.jsp_000307' depends on axioms: [propext, Classical.choice, Quot.sound]
