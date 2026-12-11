@@ -5,7 +5,9 @@ import Mathlib.Tactic.Linarith
 
 namespace JSP000307
 
-theorem jsp_000307 :
+/-- Only the finite witness `13, 14, 15`. The complete infinitude theorem is
+`JSP000307.jsp_000307` in the standalone `JSP000307-infinitude` project. -/
+theorem jsp_000307_finite_witness :
     ∃ n p₁ p₂ p₃ : ℕ,
       n = 13 ∧
       Nat.Prime p₁ ∧ Nat.Prime p₂ ∧ Nat.Prime p₃ ∧

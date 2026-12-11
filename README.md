@@ -2,6 +2,18 @@
 
 Machine-verified Lean 4 + Mathlib formalizations for Justin Sun Prize problems.
 
+## JSP-000307: complete infinitude proof
+
+The current catalog requires infinitely many triples, not just the finite witness
+`13, 14, 15`. The complete theorem is `JSP000307.jsp_000307` in the standalone
+[`proofs/JSP000307-infinitude/lean/JSP000307.lean`](proofs/JSP000307-infinitude/lean/JSP000307.lean)
+project. It delegates to Tristan Martin's Apache-2.0 formalization of Erdős
+Problem 372, vendored with attribution and license at upstream commit
+`3a68a3e594f31d3bcea6d5d8136689ea82e4b925`. See
+[`proofs/JSP000307-infinitude/VENDORED.md`](proofs/JSP000307-infinitude/VENDORED.md)
+for provenance and verification commands. The older root module now names its
+result `jsp_000307_finite_witness` to make its limited scope explicit.
+
 ## Final tally: 104 problems claimed (PR #1945)
 
 Every claimed problem has:
